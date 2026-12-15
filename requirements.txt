@@ -1,0 +1,11 @@
+# Exact versions used for the fresh run reported in README.md (Python 3.10).
+# Install the PyTorch build for your platform first (CPU or CUDA, see pytorch.org);
+# the fresh run used torch 2.9.0 built for CUDA 12.8.
+torch==2.9.0
+torch-geometric==2.8.0.post1
+torch-geometric-signed-directed==1.1.1
+numpy==2.1.2
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.7
+networkx==3.3

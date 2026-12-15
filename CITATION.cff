@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "cign-interference-gating"
+type: software
+authors:
+  - family-names: Chai
+    given-names: Jeongho
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Interpreting Phase Dominance in Complex-Valued Graph Neural Networks via Interference Gating"
+  authors:
+    - family-names: Chai
+      given-names: Jeongho
+  conference:
+    name: "Korea Computer Congress 2026 (KCC 2026)"
+    city: Jeju
+    country: KR
+  year: 2026
+  month: 6
+  languages:
+    - ko
+  notes: "Undergraduate paper track, poster P7.8-05. In Korean."
