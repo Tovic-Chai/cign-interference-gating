@@ -1,0 +1,106 @@
+{
+  "config": {
+    "graph": {
+      "num_targets": 80,
+      "num_classes": 2,
+      "feature_dim": 8,
+      "k_signal": 5,
+      "k_noise": 5,
+      "signal_strength": 1.0
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "epochs": 200,
+    "hidden": 32,
+    "lr": 0.01,
+    "weight_decay": 0.0005,
+    "phase_reg_weight": 0.001,
+    "gate_warmup_epochs": 50,
+    "min_train_acc": 0.7,
+    "max_attempts": 3,
+    "device": "cuda",
+    "evaluated_on": "the 80 labelled target nodes (these are also the training nodes)"
+  },
+  "summary": {
+    "original": {
+      "mean": 1.0,
+      "std": 0.0,
+      "per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "amplitude_destroyed": {
+      "mean": 0.9775,
+      "std": 0.03112474899497184,
+      "per_seed": [
+        1.0,
+        1.0,
+        0.9375,
+        1.0,
+        0.95
+      ]
+    },
+    "phase_destroyed": {
+      "mean": 0.4375,
+      "std": 0.2551041453994819,
+      "per_seed": [
+        0.4125,
+        0.875,
+        0.3375,
+        0.2125,
+        0.35
+      ]
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "attempts": 1,
+      "final_train_acc": 1.0,
+      "original": 1.0,
+      "amplitude_destroyed": 1.0,
+      "phase_destroyed": 0.4125
+    },
+    {
+      "seed": 1,
+      "attempts": 1,
+      "final_train_acc": 1.0,
+      "original": 1.0,
+      "amplitude_destroyed": 1.0,
+      "phase_destroyed": 0.875
+    },
+    {
+      "seed": 2,
+      "attempts": 1,
+      "final_train_acc": 1.0,
+      "original": 1.0,
+      "amplitude_destroyed": 0.9375,
+      "phase_destroyed": 0.3375
+    },
+    {
+      "seed": 3,
+      "attempts": 1,
+      "final_train_acc": 1.0,
+      "original": 1.0,
+      "amplitude_destroyed": 1.0,
+      "phase_destroyed": 0.2125
+    },
+    {
+      "seed": 4,
+      "attempts": 1,
+      "final_train_acc": 1.0,
+      "original": 1.0,
+      "amplitude_destroyed": 0.95,
+      "phase_destroyed": 0.35
+    }
+  ]
+}

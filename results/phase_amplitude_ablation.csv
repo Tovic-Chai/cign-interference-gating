@@ -1,0 +1,4 @@
+condition,acc_mean,acc_std,seed_0,seed_1,seed_2,seed_3,seed_4
+original,1.0000,0.0000,1.0000,1.0000,1.0000,1.0000,1.0000
+amplitude_destroyed,0.9775,0.0311,1.0000,1.0000,0.9375,1.0000,0.9500
+phase_destroyed,0.6350,0.1722,0.6250,0.7625,0.4500,0.4875,0.8500
